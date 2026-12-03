@@ -22,8 +22,8 @@ The exporter is essentially a script (written in javascript) which you will exec
      "imports": {
          "three": "https://unpkg.com/three@0.178.0/build/three.module.js",
          "gltfexporter" : "https://unpkg.com/three@0.178.0/examples/jsm/exporters/GLTFExporter.js",
-         "root" : "https://root.cern/js/7.9.0/modules/main.mjs",
-         "rootgeom" : "https://root.cern/js/7.9.0/modules/geom/TGeoPainter.mjs"
+         "root" : "https://root.cern/js/latest/modules/main.mjs",
+         "rootgeom" : "https://root.cern/js/latest/modules/geom/TGeoPainter.mjs"
       } }
     </script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/1.3.8/FileSaver.js"></script>
